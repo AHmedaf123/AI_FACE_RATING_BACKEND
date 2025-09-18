@@ -41,7 +41,6 @@ data/uploads/
 *.sqlite3
 
 # Environment Variables
-.env
 .env.local
 .env.production
 
